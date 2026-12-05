@@ -228,3 +228,10 @@ a.card{text-decoration:none;color:inherit}
   .svc-hero .ctas .btn{width:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+.side-links{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:.92rem}
+.side-links a{text-decoration:none;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0 0;padding:0;list-style:none}
+.facts li{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.9rem}
+.facts b{display:block;font-family:Montserrat,sans-serif;color:var(--navy);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.home-faq{padding-top:64px}
+.home-faq .faq{max-width:820px}
